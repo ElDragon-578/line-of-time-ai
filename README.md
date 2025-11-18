@@ -1,16 +1,20 @@
-# React + Vite
+# Línea de Tiempo de la Historia de la Inteligencia Artificial (1950–2025)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto presenta una línea de tiempo interactiva que resume los eventos más importantes en la evolución de la Inteligencia Artificial, desde sus fundamentos teóricos en 1950 hasta los avances contemporáneos hacia 2025.
 
-Currently, two official plugins are available:
+El objetivo es ofrecer una herramienta visual y educativa que permita comprender cómo la IA ha progresado a lo largo de las décadas, destacando hitos tecnológicos, científicos y sociales que han marcado su desarrollo.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Características del Proyecto
 
-## React Compiler
+- Línea de tiempo organizada cronológicamente desde 1950 hasta 2025.
+- Cada evento incluye fecha, título, resumen y una descripción detallada.
+- Diseño limpio orientado a la visualización y al aprendizaje.
+- Construido con enfoque en rendimiento, evitando el uso innecesario de imágenes.
+- Estructura flexible para agregar nuevos eventos en el futuro.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Tecnologías Utilizadas
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML, CSS y JavaScript.
+- React + Vite
+- WSL (Windows Subsystem for Linux) como entorno de desarrollo.
+- Git y GitHub para control de versiones.
